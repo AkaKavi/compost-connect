@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import heroImage from "../assets/images/hero1.png";
 
 function Hero() {
   return (
@@ -39,9 +40,9 @@ function Hero() {
         {/* Right */}
         <div>
           <img
-            src="https://img.sanishtech.com/u/599ce690cd18e338c5baff2cbf2d6ff9.png"
-            alt="Hero"
-            className="rounded-3xl shadow-2xl"
+            src={heroImage}
+            alt="Market vendor handing vegetable waste to a Compost Connect collector"
+            className="rounded-3xl shadow-2xl w-full h-auto"
           />
         </div>
 
